@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "name": "Double Cheese Burger",
+        "price": "₹299",
+        "image": "images/burger.png"
+    },
+    {
+        "id": 2,
+        "name": "Fries",
+        "price": "₹79",
+        "image": "images/frii.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Momos",
+        "price": "₹99",
+        "image": "images/momo.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Pizza",
+        "price": "₹399",
+        "image": "images/pizza.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Roll",
+        "price": "₹99",
+        "image": "images/roll.png"
+    },
+    {
+        "id": 6,
+        "name": "Cheese Lasagna",
+        "price": "₹299",
+        "image": "images/cheese_lasag.jpg"
+    },
+    {
+        "id": 7,
+        "name": "Sandwich",
+        "price": "₹149",
+        "image": "images/sandwich.jpg"
+    },
+    {
+        "id": 8,
+        "name": "Sphegetti",
+        "price": "₹199",
+        "image": "images/sphegetti.jpg"
+    }
+]
